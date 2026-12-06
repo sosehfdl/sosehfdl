@@ -13,7 +13,7 @@
 Computer Vision, 
 Image Generation, 
 Image Translation, 
-Open-Vocabulary Object Detection/Segmentation, 
+<br/>Open-Vocabulary Object Detection/Segmentation, 
 Camouflage Object Detection,
 Vision Language Model
 
