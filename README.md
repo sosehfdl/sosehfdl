@@ -65,7 +65,7 @@ Mar 01, 2026 ~ Present | Project | 레오스페이스 - 위성 영상 초해상�
 ## Competition
 Date | Type | Contents | Rank
 ----- | ----- | ----- | -----
-Nov 01, 2023 ~ 20, 2023 | Competition | 제주 특산물 가격 예측 AI 경진대회 [link](https://github.com/sosehfdl/Dacon_Jeju_Specialty_Product_Price_Prediction_AI) | 261th
+Nov 01, 2023 ~ 20, 2023 | Competition | 제주 특산물 가격 예측 AI 경진대회 [link](https://github.com/sosehfdl/Dacon_Jeju_Specialty_Product_Price_Prediction_AI) | 261st
 Mar 08, 2024 ~ 25, 2024 | Competition | 제6회 2024 연구개발특구 AI SPARK 산불 탐지 챌린지 [link](https://aifactory.space/task/2723/overview) | 1st
 May 01, 2024 ~ 17, 2024 | Competition | HBNU Fake audio detection competition(예선) [link](https://www.kaggle.com/competitions/hbnu-fake-audio-detection-competition/overview) | 3rd
 Jul 01, 2024 ~ 19, 2024 | Competition | SW중심대학 디지털 경진대회_SW와 생성AI의 만남 [link](https://dacon.io/competitions/official/236253/overview/description) | 46th
