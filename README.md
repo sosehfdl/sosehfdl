@@ -14,7 +14,8 @@ Computer Vision,
 Image Generation, 
 Image Translation, 
 Open-Vocabulary Object Detection/Segmentation, 
-Camouflage Object Detection
+Camouflage Object Detection,
+Vision Language Model
 
 
 ## Tech Stack
