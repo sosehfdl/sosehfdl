@@ -4,9 +4,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Alkatra&weight=500&size=45&duration=3000&pause=3&color=0080ff&center=true&vCenter=false&multiline=true&repeat=true&width=1000&height=100&lines=Welcome+to+sosehfdl's+GitHub!)](https://git.io/typing-svg)
 
 ## Information
-Nation: Republic of Korea
-<br/>University: Hanbat National University
-<br/>Major: Computer Engineering
+<br/>M.S. Researcher @ Department of Computer Engineering, Hanbat National University, 
+<br/>Daejeon 34158, Republic of Korea
 <br/>Homepage: https://sosehfdl.github.io/
 
 
