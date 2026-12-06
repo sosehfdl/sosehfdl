@@ -96,14 +96,13 @@ Oct 01, 2026 ~ Present | Journal | [KCI] 진행 중 | W.J PARK, B.G SEO, H.E JAN
 
 
 ## Technical Skills
-Category | Skills
------ | -----
-Programming | Python, C, C++, Java
-Frameworks | PyTorch, Torchvision
-Libraries | OpenCV, NumPy, Pandas, Scikit-learn, Matplotlib
-Tools & Platforms | Linux, Jupyter Notebook, Google Colab
-Research Areas | Computer Vision, Object Detection, Zero-Shot Learning, Camouflaged Object Detection, Multispectral Imaging, Vision Language Model
-Languages | Korean (Native), English (Basic)
+**Programming**&nbsp;&nbsp;&nbsp;&nbsp;Python, C, C++, Java<br/>
+**Frameworks**&nbsp;&nbsp;&nbsp;&nbsp;PyTorch, Torchvision<br/>
+**Libraries**&nbsp;&nbsp;&nbsp;&nbsp;OpenCV, NumPy, Pandas, Scikit-learn, Matplotlib<br/>
+**Tools & Platforms**&nbsp;&nbsp;&nbsp;&nbsp;Linux, Jupyter Notebook, Google Colab<br/>
+**Research Areas**&nbsp;&nbsp;&nbsp;&nbsp;Computer Vision, Object Detection, Zero-Shot Learning, Camouflaged Object Detection, Multispectral Imaging,<br/>
+Vision Language Model<br/>
+**Languages**&nbsp;&nbsp;&nbsp;&nbsp;Korean (Native), English (Basic)
 
 
 # Contact
