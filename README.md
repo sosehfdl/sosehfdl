@@ -9,7 +9,7 @@
 
 Period | Degree | Institution | GPA
 ----- | ----- | ----- | -----
-Mar. 2020 - 2026 | B.S in Department of Computer Engineering | Hanbat National University, Daejeon (Advisor: Prof. Haneol Jang) | 4.28/4.5 </br>(Major: 4.33/4.5)
+Mar. 2020 - 2026 | B.S in Department of Computer Engineering | Hanbat National University, Daejeon (Advisor: Prof. Haneol Jang) | 4.28/4.5 (Major: 4.33/4.5)
 Mar. 2026 - Present | M.S. in Department of Computer Engineering | Hanbat National University, Daejeon (Advisor: Prof. Haneol Jang) | 4.5/4.5
 
 
