@@ -1,9 +1,16 @@
 <div align="center">
   
+# Woojin Park
+
 ## Information
 <br/>M.S. Researcher @ Department of Computer Engineering, Hanbat National University, 
 <br/>Daejeon 34158, Republic of Korea
-**<br/>Homepage: [link](https://sosehfdl.github.io/) LinkedIn: [link](https://www.linkedin.com/in/woojin-park-386b1043b/) Scholar: [link](https://scholar.google.com/citations?user=1j0eCvEAAAAJ&hl=ko)**
+**<br/>[Homepage](https://sosehfdl.github.io/) | [LinkedIn](https://www.linkedin.com/in/woojin-park-386b1043b/) | [Scholar](https://scholar.google.com/citations?user=1j0eCvEAAAAJ&hl=ko)**
+
+Period | Degree | Institution | GPA
+----- | ----- | ----- | -----
+Mar. 2020 - 2026 | B.S in Department of Computer Engineering | Hanbat National University, Daejeon (Advisor: Prof. Haneol Jang) | 4.28/4.5 (Major: 4.33/4.5)
+Mar. 2026 - Present | M.S. in Department of Computer Engineering | Hanbat National University, Daejeon (Advisor: Prof. Haneol Jang) | 4.5/4.5
 
 
 ## Interests
@@ -13,10 +20,6 @@ Image Translation,
 <br/>Open-Vocabulary Object Detection/Segmentation, 
 Camouflage Object Detection,
 Vision Language Model
-
-
-## Tech Stack
-<img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/Numpy-013243?style=flat&logo=Numpy&logoColor=white"/> <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=PyTorch&logoColor=white"/> 
 
 
 ## Work Experience
@@ -90,6 +93,17 @@ Jun 01, 2026 ~ Present | Journal | [JCDE] 심사 중 | J.S LEE, W.J PARK, H.E JA
 Jul 30, 2026 ~ Present | Conference | [IWAIT2027] SSIRF: signed spectral innovation and reliability fusion for multispectral camouflaged object detection | W.J PARK, H.E JANG
 Sep 01, 2026 ~ Present | Conference | [CVPR2027] 심사 중 | W.J PARK, J.S LEE, H.E JANG
 Oct 01, 2026 ~ Present | Journal | [KCI] 진행 중 | W.J PARK, B.G SEO, H.E JANG
+
+
+## Technical Skills
+Category | Skills
+----- | -----
+Programming | Python, C, C++, Java
+Frameworks | PyTorch, Torchvision
+Libraries | OpenCV, NumPy, Pandas, Scikit-learn, Matplotlib
+Tools & Platforms | Linux, Jupyter Notebook, Google Colab
+Research Areas | Computer Vision, Object Detection, Zero-Shot Learning, Camouflaged Object Detection, Multispectral Imaging, Vision Language Model
+Languages | Korean (Native), English (Basic)
 
 
 # Contact
