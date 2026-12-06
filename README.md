@@ -89,7 +89,7 @@ Oct 01, 2025 ~ Dec 10, 2025 | Journal | [2026 IKEEE KCI] 조도 적응형 게이
 Jan 01, 2026 ~ July 01, 2026 | Journal | [SCIE-SciRep] Military terrain-conditioned decoy-aware mask refinement network for open-vocabulary camouflaged object segmentation [link](https://www.nature.com/articles/s41598-026-65105-3) | W.J PARK, C.E PARK, H.E JANG
 May 01, 2026 ~ Present | Journal | [TMM] 심사 중 | J.S LEE, W.J PARK, H.E JANG
 Jun 01, 2026 ~ Present | Journal | [JCDE] 심사 중 | J.S LEE, W.J PARK, H.E JANG
-Jul 30, 2026 ~ Present | Conference | [IWAIT2027] 진행 중 | W.J PARK, H.E JANG
+Jul 30, 2026 ~ Present | Conference | [IWAIT2027] SSIRF: signed spectral innovation and reliability fusion for multispectral camouflaged object detection | W.J PARK, H.E JANG
 Sep 01, 2026 ~ Present | Conference | [CVPR2027] 심사 중 | W.J PARK, J.S LEE, H.E JANG
 Oct 01, 2026 ~ Present | Journal | [KCI] 진행 중 | W.J PARK, B.G SEO, H.E JANG
 
