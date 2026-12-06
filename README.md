@@ -6,7 +6,9 @@
 ## Information
 <br/>M.S. Researcher @ Department of Computer Engineering, Hanbat National University, 
 <br/>Daejeon 34158, Republic of Korea
-<br/>Homepage: https://sosehfdl.github.io/
+<br/>Homepage: [link](https://sosehfdl.github.io/)
+<br/>LinkedIn: [link](https://www.linkedin.com/in/woojin-park-386b1043b/)
+<br/>Scholar: [link](https://scholar.google.com/citations?user=1j0eCvEAAAAJ&hl=ko)
 
 
 ## Interests
