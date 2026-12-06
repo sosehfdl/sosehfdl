@@ -1,5 +1,3 @@
-<div align="center">
-  
 # Woojin Park
 
 ## Information
@@ -106,5 +104,4 @@ Vision Language Model<br/>
 
 
 # Contact
-<a href="mailto:bakvi12@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-</div>
+<a href="mailto:bakvi12@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
