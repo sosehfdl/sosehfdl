@@ -70,7 +70,7 @@ Jul 01, 2024 ~ 19, 2024 | Competition | SW중심대학 디지털 경진대회_SW
 Sep 01, 2024 ~ Oct 15, 2024 | Competition | WHISPERS 2024 MMSeg-YREB: Multi-Modal Remote Sensing Semantic Segmentation Challenge [link](https://codalab.lisn.upsaclay.fr/competitions/19945) | 9th
 May 01, 2025 ~ May 16, 2025 | Competition | 2025 SW중심대학 디지털 경진대회 : AI부문(예선) [link](https://www.kaggle.com/competitions/fake-text-detection-competition/overview) | 4th
 Nov 01, 2024 ~ Dec 04, 2025 | Competition | 2025 컴퓨터공학과 캡스톤디자인 [link](https://github.com/HBNU-SWUNIV/come-capstone25-AerD) | 1st
-Oct 21, 2026 ~ Dec 06, 2026 | Competition | ACCV ’26 PVI workshop - Instance 3D Capture Challenge [link](https://drive.google.com/file/d/17HTV_W8-xtLVEnNKWXog6SSKm9YWVNfN/view?usp=sharing)] | 2nd
+Oct 21, 2026 ~ Dec 06, 2026 | Competition | ACCV ’26 PVI workshop - Instance 3D Capture Challenge [link](https://drive.google.com/file/d/17HTV_W8-xtLVEnNKWXog6SSKm9YWVNfN/view?usp=sharing) | 2nd
 
 
 ## Conference & Journal
